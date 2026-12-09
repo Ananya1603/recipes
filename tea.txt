@@ -1,1 +1,2 @@
 Tea: water, milk, tea leaves, sugar
+Preparation: Boil water, add tea leaves, milk and sugar.
