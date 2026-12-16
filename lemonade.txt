@@ -1,2 +1,1 @@
 Lemonade: lemon, water, sugar, salt
-Incorrect ingredient: salt.
