@@ -1,1 +1,2 @@
 Fast-forward merge practice
+Change made on feature branch
